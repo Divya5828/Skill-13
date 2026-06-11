@@ -1,0 +1,29 @@
+# View all contexts
+kubectl config get-contexts
+
+# Switch to Docker Desktop context
+kubectl config use-context docker-desktop
+
+#List all clusters
+kubectl config get-clusters
+
+# Check cluster nodes
+kubectl get nodes
+
+# View cluster info
+kubectl cluster-info
+
+# Check running pods
+kubectl get pods
+
+# Create an Nginx deployment
+kubectl create deployment nginx --image=nginx
+
+# Expose the deployment as a LoadBalancer on port 80
+kubectl expose deployment nginx --type=LoadBalancer --port=80
+
+# Check running pods
+kubectl get pods
+
+# View services
+kubectl get svc
